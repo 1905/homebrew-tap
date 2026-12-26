@@ -38,6 +38,6 @@ Install one of the two, not both: each of them brings the command `icepick-dev`.
 | Folder | What | Command | Here now |
 |---|---|---|---|
 | `Casks/` | desktop apps for macOS | `brew install --cask 1905/tap/<name>` | `stylus`, `icepick-dev` |
-| `Formula/` | terminal programs for macOS and Linux | `brew install 1905/tap/<name>` | `icepick-dev` |
+| `.` (tap root) | terminal programs for macOS and Linux | `brew install 1905/tap/<name>` | `aespass`, `icepick-dev`, `lobo`, `rival` |
 
 The two files of Icepick Dev are generated for each version. Do not edit them by hand.
