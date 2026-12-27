@@ -1,25 +1,25 @@
 class IcepickDev < Formula
   desc "Pre-release CLI for renting a private RTX 5090 and running an uncensored LLM"
   homepage "https://icepick.mos6581.cc"
-  version "0.4.0-dev.26"
+  version "0.4.0-dev.27"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://icepick.mos6581.cc/dev/icepick-dev-cli-0.4.0-dev.26-mac-arm64.tar.gz"
-      sha256 "6010c8414131e62b5eabf404a762b64bf50e239a4a6827c681d22164248a1ac8"
+      url "https://icepick.mos6581.cc/dev/icepick-dev-cli-0.4.0-dev.27-mac-arm64.tar.gz"
+      sha256 "77b8f0360e8b97ecce74f399c2657010dc0bdb712ad0eceeb702800d6d887840"
     end
 
     on_intel do
-      url "https://icepick.mos6581.cc/dev/icepick-dev-cli-0.4.0-dev.26-mac-x86_64.tar.gz"
-      sha256 "278c96e166880a79b3e60cb9f59a1284ebea3aa9ada7ab1f0831dc90d03b7582"
+      url "https://icepick.mos6581.cc/dev/icepick-dev-cli-0.4.0-dev.27-mac-x86_64.tar.gz"
+      sha256 "dd3639f1fe213627627faf6eafe06f975160ac709fc6273b54fa8677968aa1b3"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://icepick.mos6581.cc/dev/icepick-dev-cli-0.4.0-dev.26-linux-x86_64.tar.gz"
-      sha256 "678a1e49f1ca5b4ce769ada4ffa2161315c1a6b44508be668f673bdadf18b118"
+      url "https://icepick.mos6581.cc/dev/icepick-dev-cli-0.4.0-dev.27-linux-x86_64.tar.gz"
+      sha256 "e00fa375e96ff7abd5e7cc9bc00f70b0808174c06635190e1930b49039ad47e0"
     end
   end
 
