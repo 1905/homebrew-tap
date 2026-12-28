@@ -1,9 +1,9 @@
 cask "icepick-dev" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.4.0-dev.29"
-  sha256 arm:   "13522c993e408acc7e08271b1ce70045b81749a5059b5c3a8be0777bafc714bb",
-         intel: "0618340ef51c09928c13a1b9c6ab6fed99d2cbbdedcf2d8e347799a16f2cf325"
+  version "0.4.0-dev.30"
+  sha256 arm:   "5b5aecd0c7a301f30508362f34ec5e777a2c02207ba6513a59f7750061003bc3",
+         intel: "a2c31799b4d6344ca30652c96c114e47a8dce3555f3028260143287fd5e4b0c3"
 
   url "https://icepick.mos6581.cc/dev/Icepick-Dev-#{version}-mac-#{arch}.dmg"
   name "Icepick Dev"
