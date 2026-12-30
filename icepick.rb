@@ -1,25 +1,25 @@
 class Icepick < Formula
   desc "Rent a private RTX 5090 and run an uncensored local-API LLM"
-  homepage "https://icepick.mos6581.cc"
+  homepage "https://github.com/1905/icepick"
   version "0.5.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://icepick.mos6581.cc/app/icepick-cli-0.5.1-mac-arm64.tar.gz"
-      sha256 "9fe340a39a4122331360d8be38f399efa1eb375c7b3f9ab969e2a846757a369c"
+      url "https://github.com/1905/icepick/releases/download/v0.5.1/icepick-cli-0.5.1-mac-arm64.tar.gz"
+      sha256 "1e1e2208e73c9f1da8f9113a73e6b0e742ba4decf7d9fc17fa2f407cf7a9a94f"
     end
 
     on_intel do
-      url "https://icepick.mos6581.cc/app/icepick-cli-0.5.1-mac-x86_64.tar.gz"
-      sha256 "7cd45dade9aeddb999740ff1c889769a713355ddd9ec303daa61336ba6e88ebe"
+      url "https://github.com/1905/icepick/releases/download/v0.5.1/icepick-cli-0.5.1-mac-x86_64.tar.gz"
+      sha256 "3ba422d169f4ffea0c0337cbd6ff61f2681396b0a1e86d5b19a34a1717870e8d"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://icepick.mos6581.cc/app/icepick-cli-0.5.1-linux-x86_64.tar.gz"
-      sha256 "86f113d0023789035f32eb212968c38fd5ec71c555cc1101e93273e6301567f1"
+      url "https://github.com/1905/icepick/releases/download/v0.5.1/icepick-cli-0.5.1-linux-x86_64.tar.gz"
+      sha256 "690f6457e589d5aa3ac200cb531e6ac394ff2470354eb4bf21b7dd6cf9922581"
     end
   end
 

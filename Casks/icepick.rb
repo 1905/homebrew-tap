@@ -2,13 +2,13 @@ cask "icepick" do
   arch arm: "arm64", intel: "x86_64"
 
   version "0.5.1"
-  sha256 arm:   "6a37429a8f50b4357aad2ec9a151da318e3930b4721039eeb84795219a90b92e",
-         intel: "12348d61d281492758ceb9cd2421cfca8438525c0858ce2eaf17e9bcd3acf5cd"
+  sha256 arm:   "8861c4599eeaf8129aed40e7c1c4d7c55a79577657e6562776f98c4a3e089362",
+         intel: "baab15ed1f1c0e009123820328e6f752feb55071b317c91d1e401b0fb7953c44"
 
-  url "https://icepick.mos6581.cc/app/Icepick-#{version}-mac-#{arch}.dmg"
+  url "https://github.com/1905/icepick/releases/download/v#{version}/Icepick-#{version}-mac-#{arch}.dmg"
   name "Icepick"
   desc "Rent a private RTX 5090 and run an uncensored local-API LLM"
-  homepage "https://icepick.mos6581.cc"
+  homepage "https://github.com/1905/icepick"
 
   depends_on macos: ">= :sonoma"
 
